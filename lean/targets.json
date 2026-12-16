@@ -12,20 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "16c800e3348fd8c00943793706e56c15e041b45a46b5c106ddcef48ef5779bac",
-      "source": {
-        "revision": "c702dd5cd1f95070943820c4453b8982c9461b2c",
-        "path": "README.md",
-        "sha256": "1b36af2d244cd4ce07a8a060ccaec61df25906d1438fa74aea057f93c1e86dc4",
-        "authors": [
-          "Manting Guo",
-          "Peiru Kuang",
-          "Yan Wang"
-        ],
-        "locator": "p. 12, Lemma 4.2",
-        "prior_credit": "Guo, Kuang and Wang give the proof in the cited edition."
-      },
       "reading": {
         "en": {
           "statement": "Uniformly for $0\\le t\\le c$, let $p_t\\in(0,1]$ solve $p_t+tp_t^4=1$. For $|U|\\le3$ and $v\\notin U$, $P_{t,U}(v)=p_t+O(\\log d/d)$. For $1\\le|S|\\le4$, $I_S(t)/I_\\varnothing(t)=p_t^{|S|}+O(\\log d/d)$.",
@@ -37,7 +23,45 @@
           "title": "正方形填充空置概率的一致估计",
           "value": "该结论估计至多四个顶点同时空置的概率。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The empty conditioning set is allowed.",
+        "correspondence": {
+          "conclusion": "Uniformly for $0\\le t\\le c$, let $p_t\\in(0,1]$ solve $p_t+tp_t^4=1$. For $|U|\\le3$ and $v\\notin U$, $P_{t,U}(v)=p_t+O(\\log d/d)$. For $1\\le|S|\\le4$, $I_S(t)/I_\\varnothing(t)=p_t^{|S|}+O(\\log d/d)$.",
+          "correspondence": "The root lies in the positive unit interval and is unique by strict increase. One error constant covers both finite set estimates.",
+          "definitions": "A subcube of the binary cube fixes some coordinates. Its dimension counts the free coordinates. Put $n=2^{d-1}$. Write $f_D(d)$ for the number of partitions with dimensions in $D$, a single index for one allowed dimension and no index for unrestricted dimensions. $p=\\sqrt3-1$, $\\alpha=(1-p)/2$, $\\gamma=-\\log p-\\alpha$, $a=n(\\log d-1+\\gamma)$. For $d\\ge2$, put $D=\\binom d2$ and $0\\le t\\le c=(1-p)/p^4$. Sample disjoint square families $B$ proportionally to weight $(t/D)^{|B|}$. Write $I_U(t)$ for the total weight avoiding $U$ and $P_{t,U}(v)=I_{U\\cup\\{v\\}}(t)/I_U(t)$.",
+          "hypotheses": "A subcube of the binary cube fixes some coordinates. Its dimension counts the free coordinates. Put $n=2^{d-1}$. Write $f_D(d)$ for the number of partitions with dimensions in $D$, a single index for one allowed dimension and no index for unrestricted dimensions. $p=\\sqrt3-1$, $\\alpha=(1-p)/2$, $\\gamma=-\\log p-\\alpha$, $a=n(\\log d-1+\\gamma)$. For $d\\ge2$, put $D=\\binom d2$ and $0\\le t\\le c=(1-p)/p^4$. Sample disjoint square families $B$ proportionally to weight $(t/D)^{|B|}$. Write $I_U(t)$ for the total weight avoiding $U$ and $P_{t,U}(v)=I_{U\\cup\\{v\\}}(t)/I_U(t)$.",
+          "reviewer": "site-review-EE2PLogtvdG78amYwS8SUb4vjqbDbEw9zqI42UsT1Fc",
+          "scope": "p. 12, Lemma 4.2",
+          "source_statement": "Lemma 4.2 . Uniformly for all t\\in[0,c] , all sets U with |U|\\leq 3 , and all vertices v\\notin U , we have P_{t,U}(v)=p(t)+O(\\log d/d). (4.2) Thus for every subset S\\subseteq V(Q_{d}) with 1\\leq|S|\\leq 4 , \\mathbb{P}_{t}(\\text{all vertices in }S\\text{ are uncovered})=p(t)^{|S|}+O(\\log d/d). (4.3)"
+        },
+        "dependencies": "Mathlib, finite sets and real arithmetic. All paper-specific definitions appear above the target.",
+        "domains": "A subcube of the binary cube fixes some coordinates. Its dimension counts the free coordinates. Put $n=2^{d-1}$. Write $f_D(d)$ for the number of partitions with dimensions in $D$, a single index for one allowed dimension and no index for unrestricted dimensions. $p=\\sqrt3-1$, $\\alpha=(1-p)/2$, $\\gamma=-\\log p-\\alpha$, $a=n(\\log d-1+\\gamma)$. For $d\\ge2$, put $D=\\binom d2$ and $0\\le t\\le c=(1-p)/p^4$. Sample disjoint square families $B$ proportionally to weight $(t/D)^{|B|}$. Write $I_U(t)$ for the total weight avoiding $U$ and $P_{t,U}(v)=I_{U\\cup\\{v\\}}(t)/I_U(t)$.",
+        "evidence": {
+          "audit_sha256": "d5b38e8dc8e3d28b9bc56059a558bc905b3c640113ae266d5378a02f7ff3ece3",
+          "owner_pull_request": 1,
+          "proposal_sha256": "05dc864b493d117105ccf81ff36a91dac64de58efcda0bcdf80e7eecd0b4cf1c"
+        },
+        "nonvacuity": "At zero activity the root is one.",
+        "preparer": "site-publication-c702dd5cd1f95070943820c4453b8982c9461b2c",
+        "reviewer": "site-review-EE2PLogtvdG78amYwS8SUb4vjqbDbEw9zqI42UsT1Fc",
+        "source_sha256": "1b36af2d244cd4ce07a8a060ccaec61df25906d1438fa74aea057f93c1e86dc4",
+        "target_digest": "16c800e3348fd8c00943793706e56c15e041b45a46b5c106ddcef48ef5779bac"
+      },
+      "source": {
+        "authors": [
+          "Manting Guo",
+          "Peiru Kuang",
+          "Yan Wang"
+        ],
+        "locator": "p. 12, Lemma 4.2",
+        "path": "README.md",
+        "prior_credit": "Guo, Kuang and Wang give the proof in the cited edition.",
+        "revision": "c702dd5cd1f95070943820c4453b8982c9461b2c",
+        "sha256": "1b36af2d244cd4ce07a8a060ccaec61df25906d1438fa74aea057f93c1e86dc4"
+      },
+      "state": "ready",
+      "target_digest": "16c800e3348fd8c00943793706e56c15e041b45a46b5c106ddcef48ef5779bac"
     }
   }
 }
