@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The empty set of excluded vertices is allowed.",
+      "clause": "subcube-13",
+      "conclusion": "Both differences are at most a multiple of the printed error.",
+      "definitions": "The root of the equation lies above zero and is at most one.",
+      "dependencies": "Uses the partition function of packings that avoid a set.",
+      "hypotheses": "At most three vertices are excluded in the first estimate.",
+      "nonvacuity": "At activity zero the root is one and both estimates are exact.",
+      "quantifiers": "One constant serves all activities, sets and vertices.",
+      "scope_and_credit": "The credit to Guo, Kuang and Wang matches the edition.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "05dc864b493d117105ccf81ff36a91dac64de58efcda0bcdf80e7eecd0b4cf1c",
+  "repository": "lean4human/L4H-20261216-083419-7DC2-GKWSquareVacancyEstimates",
+  "reviewer_operation": "site-review-EE2PLogtvdG78amYwS8SUb4vjqbDbEw9zqI42UsT1Fc",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The lemma has an estimate for one vertex with at most three excluded vertices and an estimate for up to four vertices at once. The target states both with the root of the fixed point equation and one constant for all activities in the printed range.",
+  "source_digest": "1b36af2d244cd4ce07a8a060ccaec61df25906d1438fa74aea057f93c1e86dc4",
+  "target_id": "proposition"
+}

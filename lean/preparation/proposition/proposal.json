@@ -1,0 +1,77 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Lemma 4.2 . Uniformly for all t\\in[0,c] , all sets U with |U|\\leq 3 , and all vertices v\\notin U , we have P_{t,U}(v)=p(t)+O(\\log d/d). (4.2) Thus for every subset S\\subseteq V(Q_{d}) with 1\\leq|S|\\leq 4 , \\mathbb{P}_{t}(\\text{all vertices in }S\\text{ are uncovered})=p(t)^{|S|}+O(\\log d/d). (4.3)",
+      "id": "subcube-13",
+      "lean_fragment": "def wishpool_target_prop : Prop :=\n  ∃ C : ℝ, 0 < C ∧ ∀ᶠ d : ℕ in atTop, ∀ t ∈ Set.Icc 0 gkwC,\n    ∃ p ∈ Set.Ioc (0:ℝ) 1, p+t*p^4 = 1 ∧\n    (∀ U : Set (GKWPoint 2 d), U.ncard ≤ 3 → ∀ v ∉ U,\n      |gkwVac t U v - p| ≤ C * Real.log d / d) ∧\n    (∀ S : Set (GKWPoint 2 d), 1 ≤ S.ncard → S.ncard ≤ 4 →\n      |gkwI S t / gkwI (d := d) ∅ t - p^S.ncard| ≤ C * Real.log d / d)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-c702dd5cd1f95070943820c4453b8982c9461b2c",
+  "reading": {
+    "en": {
+      "contribution": "Uniform estimates for square packing vacancies.",
+      "credit": "Guo, Kuang and Wang give the proof in the cited edition.",
+      "motivation": "This estimates joint vacancy at up to four vertices.",
+      "statement": "Uniformly for $0\\le t\\le c$, let $p_t\\in(0,1]$ solve $p_t+tp_t^4=1$. For $|U|\\le3$ and $v\\notin U$, $P_{t,U}(v)=p_t+O(\\log d/d)$. For $1\\le|S|\\le4$, $I_S(t)/I_\\varnothing(t)=p_t^{|S|}+O(\\log d/d)$.",
+      "title": "Uniform estimates for square packing vacancies"
+    },
+    "zh": {
+      "contribution": "正方形填充空置概率的一致估计。",
+      "credit": "Guo、Kuang 和 Wang 在原文中给出了证明。",
+      "motivation": "该结论估计至多四个顶点同时空置的概率。",
+      "statement": "对 $0\\le t\\le c$，令 $p_t\\in(0,1]$ 满足 $p_t+tp_t^4=1$。当 $|U|\\le3$ 且 $v\\notin U$ 时，$P_{t,U}(v)=p_t+O(\\log d/d)$。当 $1\\le|S|\\le4$ 时，$I_S(t)/I_\\varnothing(t)=p_t^{|S|}+O(\\log d/d)$。误差一致。",
+      "title": "正方形填充空置概率的一致估计"
+    }
+  },
+  "repository": "lean4human/L4H-20261216-083419-7DC2-GKWSquareVacancyEstimates",
+  "review_scope": {
+    "boundary_cases": "The empty conditioning set is allowed.",
+    "correspondence": {
+      "conclusion": "Uniformly for $0\\le t\\le c$, let $p_t\\in(0,1]$ solve $p_t+tp_t^4=1$. For $|U|\\le3$ and $v\\notin U$, $P_{t,U}(v)=p_t+O(\\log d/d)$. For $1\\le|S|\\le4$, $I_S(t)/I_\\varnothing(t)=p_t^{|S|}+O(\\log d/d)$.",
+      "correspondence": "The root lies in the positive unit interval and is unique by strict increase. One error constant covers both finite set estimates.",
+      "definitions": "A subcube of the binary cube fixes some coordinates. Its dimension counts the free coordinates. Put $n=2^{d-1}$. Write $f_D(d)$ for the number of partitions with dimensions in $D$, a single index for one allowed dimension and no index for unrestricted dimensions. $p=\\sqrt3-1$, $\\alpha=(1-p)/2$, $\\gamma=-\\log p-\\alpha$, $a=n(\\log d-1+\\gamma)$. For $d\\ge2$, put $D=\\binom d2$ and $0\\le t\\le c=(1-p)/p^4$. Sample disjoint square families $B$ proportionally to weight $(t/D)^{|B|}$. Write $I_U(t)$ for the total weight avoiding $U$ and $P_{t,U}(v)=I_{U\\cup\\{v\\}}(t)/I_U(t)$.",
+      "hypotheses": "A subcube of the binary cube fixes some coordinates. Its dimension counts the free coordinates. Put $n=2^{d-1}$. Write $f_D(d)$ for the number of partitions with dimensions in $D$, a single index for one allowed dimension and no index for unrestricted dimensions. $p=\\sqrt3-1$, $\\alpha=(1-p)/2$, $\\gamma=-\\log p-\\alpha$, $a=n(\\log d-1+\\gamma)$. For $d\\ge2$, put $D=\\binom d2$ and $0\\le t\\le c=(1-p)/p^4$. Sample disjoint square families $B$ proportionally to weight $(t/D)^{|B|}$. Write $I_U(t)$ for the total weight avoiding $U$ and $P_{t,U}(v)=I_{U\\cup\\{v\\}}(t)/I_U(t)$.",
+      "reviewer": "site-review-EE2PLogtvdG78amYwS8SUb4vjqbDbEw9zqI42UsT1Fc",
+      "scope": "p. 12, Lemma 4.2",
+      "source_statement": "Lemma 4.2 . Uniformly for all t\\in[0,c] , all sets U with |U|\\leq 3 , and all vertices v\\notin U , we have P_{t,U}(v)=p(t)+O(\\log d/d). (4.2) Thus for every subset S\\subseteq V(Q_{d}) with 1\\leq|S|\\leq 4 , \\mathbb{P}_{t}(\\text{all vertices in }S\\text{ are uncovered})=p(t)^{|S|}+O(\\log d/d). (4.3)"
+    },
+    "dependencies": "Mathlib, finite sets and real arithmetic. All paper-specific definitions appear above the target.",
+    "domains": "A subcube of the binary cube fixes some coordinates. Its dimension counts the free coordinates. Put $n=2^{d-1}$. Write $f_D(d)$ for the number of partitions with dimensions in $D$, a single index for one allowed dimension and no index for unrestricted dimensions. $p=\\sqrt3-1$, $\\alpha=(1-p)/2$, $\\gamma=-\\log p-\\alpha$, $a=n(\\log d-1+\\gamma)$. For $d\\ge2$, put $D=\\binom d2$ and $0\\le t\\le c=(1-p)/p^4$. Sample disjoint square families $B$ proportionally to weight $(t/D)^{|B|}$. Write $I_U(t)$ for the total weight avoiding $U$ and $P_{t,U}(v)=I_{U\\cup\\{v\\}}(t)/I_U(t)$.",
+    "nonvacuity": "At zero activity the root is one.",
+    "preparer": "site-publication-c702dd5cd1f95070943820c4453b8982c9461b2c",
+    "reviewer": "site-review-EE2PLogtvdG78amYwS8SUb4vjqbDbEw9zqI42UsT1Fc",
+    "source_sha256": "1b36af2d244cd4ce07a8a060ccaec61df25906d1438fa74aea057f93c1e86dc4",
+    "target_digest": "16c800e3348fd8c00943793706e56c15e041b45a46b5c106ddcef48ef5779bac"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Manting Guo",
+      "Peiru Kuang",
+      "Yan Wang"
+    ],
+    "locator": "p. 12, Lemma 4.2",
+    "path": "README.md",
+    "prior_credit": "Guo, Kuang and Wang give the proof in the cited edition.",
+    "revision": "c702dd5cd1f95070943820c4453b8982c9461b2c",
+    "sha256": "1b36af2d244cd4ce07a8a060ccaec61df25906d1438fa74aea057f93c1e86dc4"
+  },
+  "source_digest": "1b36af2d244cd4ce07a8a060ccaec61df25906d1438fa74aea057f93c1e86dc4",
+  "sources": {
+    "README.md": {
+      "sha256": "1b36af2d244cd4ce07a8a060ccaec61df25906d1438fa74aea057f93c1e86dc4"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\nopen Filter Topology\nopen scoped Classical\n\nabbrev GKWPoint (q d : ℕ) := Fin d → Fin q\n\ndef gkwCube {q d : ℕ} (B : Set (GKWPoint q d)) (r : ℕ) : Prop :=\n  ∃ (S : Finset (Fin d)) (a : GKWPoint q d),\n    S.card = r ∧ B = {x | ∀ i, i ∉ S → x i = a i}\n\ndef gkwPartitions (q d : ℕ) (D : Set ℕ) (A : Set (GKWPoint q d)) :=\n  {P : Set (Set (GKWPoint q d)) |\n    (∀ B ∈ P, ∃ r ∈ D, gkwCube B r) ∧\n    P.Pairwise Disjoint ∧ ⋃₀ P = A}\n\nnoncomputable def gkwF (q d : ℕ) (D : Set ℕ) : ℝ :=\n  (gkwPartitions q d D Set.univ).ncard\n\nnoncomputable def gkwN (d : ℕ) : ℝ := (2 : ℝ)^(d-1)\nnoncomputable def gkwP : ℝ := Real.sqrt 3 - 1\nnoncomputable def gkwAlpha : ℝ := (1 - gkwP) / 2\nnoncomputable def gkwGamma : ℝ := -Real.log gkwP - gkwAlpha\nnoncomputable def gkwCount {q d : ℕ} (P : Set (Set (GKWPoint q d))) (r : ℕ) :=\n  {B ∈ P | gkwCube B r}.ncard\n\nnoncomputable def gkwCovered {q d : ℕ} (P : Set (Set (GKWPoint q d))) (I : Set ℕ) :=\n  {v | ∃ B ∈ P, v ∈ B ∧ ∃ r ∈ I, gkwCube B r}.ncard\n\nnoncomputable def gkwProb {q d : ℕ} (D : Set ℕ)\n    (E : Set (Set (GKWPoint q d)) → Prop) : ℝ :=\n  ({P ∈ gkwPartitions q d D Set.univ | E P}.ncard : ℝ) / gkwF q d D\n\ndef gkwSide {d : ℕ} (v : GKWPoint 2 d) : ℕ :=\n  (∑ i, (v i).val) % 2\n\ndef gkwBalanced {d : ℕ} (A : Set (GKWPoint 2 d)) (b : ℕ) : Prop :=\n  ∀ j : ℕ, j < 2 → {v ∈ A | gkwSide v = j}.ncard = b\n\nnoncomputable def gkwPsi (q x : ℝ) : ℝ :=\n  Real.log (1 + q/2)/2 - x - (1-2*x)/2 * Real.log (1-2*x) - x * Real.log q\nnoncomputable def gkwC : ℝ := (1-gkwP) / gkwP^4\nnoncomputable def gkwRho (d : ℕ) : ℝ := (Real.log d / d)^(1/3:ℝ)\n\ndef gkwPack {d : ℕ} (U : Set (GKWPoint 2 d)) (B : Set (Set (GKWPoint 2 d))) :=\n  B.Pairwise Disjoint ∧ ∀ F ∈ B, gkwCube F 2 ∧ Disjoint F U\n\nnoncomputable def gkwI {d : ℕ} (U : Set (GKWPoint 2 d)) (t : ℝ) :=\n  ∑ B : Set (Set (GKWPoint 2 d)), if gkwPack U B then\n    (t / Nat.choose d 2) ^ B.ncard else (0:ℝ)\n\nnoncomputable def gkwVac {d : ℕ} (t : ℝ) (U : Set (GKWPoint 2 d)) (v : GKWPoint 2 d) :=\n  gkwI (insert v U) t / gkwI U t\n\nnoncomputable def gkwDeg {d : ℕ} (A : Set (GKWPoint 2 d)) (v : GKWPoint 2 d) :=\n  {w ∈ A | {i | w i ≠ v i}.ncard = 1}.ncard\n\ndef wishpool_target_prop : Prop :=\n  ∃ C : ℝ, 0 < C ∧ ∀ᶠ d : ℕ in atTop, ∀ t ∈ Set.Icc 0 gkwC,\n    ∃ p ∈ Set.Ioc (0:ℝ) 1, p+t*p^4 = 1 ∧\n    (∀ U : Set (GKWPoint 2 d), U.ncard ≤ 3 → ∀ v ∉ U,\n      |gkwVac t U v - p| ≤ C * Real.log d / d) ∧\n    (∀ S : Set (GKWPoint 2 d), 1 ≤ S.ncard → S.ncard ≤ 4 →\n      |gkwI S t / gkwI (d := d) ∅ t - p^S.ncard| ≤ C * Real.log d / d)\n",
+    "state": "preparing",
+    "target_digest": "16c800e3348fd8c00943793706e56c15e041b45a46b5c106ddcef48ef5779bac"
+  },
+  "target_id": "proposition"
+}
