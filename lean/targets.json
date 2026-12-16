@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-083419-7DC2-GKWSquareVacancyEstimates",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "16c800e3348fd8c00943793706e56c15e041b45a46b5c106ddcef48ef5779bac",
+      "source": {
+        "revision": "c702dd5cd1f95070943820c4453b8982c9461b2c",
+        "path": "README.md",
+        "sha256": "1b36af2d244cd4ce07a8a060ccaec61df25906d1438fa74aea057f93c1e86dc4",
+        "authors": [
+          "Manting Guo",
+          "Peiru Kuang",
+          "Yan Wang"
+        ],
+        "locator": "p. 12, Lemma 4.2",
+        "prior_credit": "Guo, Kuang and Wang give the proof in the cited edition."
+      },
+      "reading": {
+        "en": {
+          "statement": "Uniformly for $0\\le t\\le c$, let $p_t\\in(0,1]$ solve $p_t+tp_t^4=1$. For $|U|\\le3$ and $v\\notin U$, $P_{t,U}(v)=p_t+O(\\log d/d)$. For $1\\le|S|\\le4$, $I_S(t)/I_\\varnothing(t)=p_t^{|S|}+O(\\log d/d)$.",
+          "title": "Uniform estimates for square packing vacancies",
+          "value": "This estimates joint vacancy at up to four vertices."
+        },
+        "zh": {
+          "statement": "对 $0\\le t\\le c$，令 $p_t\\in(0,1]$ 满足 $p_t+tp_t^4=1$。当 $|U|\\le3$ 且 $v\\notin U$ 时，$P_{t,U}(v)=p_t+O(\\log d/d)$。当 $1\\le|S|\\le4$ 时，$I_S(t)/I_\\varnothing(t)=p_t^{|S|}+O(\\log d/d)$。误差一致。",
+          "title": "正方形填充空置概率的一致估计",
+          "value": "该结论估计至多四个顶点同时空置的概率。"
+        }
+      }
+    }
+  }
 }
